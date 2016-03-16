@@ -1,7 +1,5 @@
 Outlines objectives and actions to ensure success.
 
-_WIP: convert tables, page links, formatting and complete strategy. This will eventually live in a wiki, possibly on GitHub._
-
 ## Contents
 
 1. [Product Opportunity Assessment](#product-opportunity-assessment)
@@ -36,7 +34,7 @@ _WIP: convert tables, page links, formatting and complete strategy. This will ev
 7. How will we get this product to market? ([go-to-market strategy](#market))
 8. How will we measure success/make money from this product? ([metrics/revenue strategy](#roadmap))
 9. What factors are critical to success? ([solution requirements](#roadmap))
-10. Source [^13]
+10. Source <sup>13</sup>
 
 ## Value Proposition
 
@@ -47,7 +45,7 @@ We are helping Oregon voters make bias-free informed decisions and empower journ
 -  Journalists are used to looking at campaign finance data with a particular perspective: Seeing which candidate is raising the most, from whom, and how that money is later being spent. But Kagglers came back with more than a dozen novel applications of the data that could help reporters spot anomalies, find hidden influence and add rich metadata that could open up new reporting possibilities. [Kaggle](http://blog.kaggle.com/2012/11/05/winners-of-campaign-finance-investigative-reporting-prospect/)
 -  When it comes to using data to understand politics, journalists are playing checkers while political consultants are playing chess. [IRE](http://www.ire.org/blog/ire-news/2012/11/05/data-science-meet-campaign-finance/)
 -  Raise awareness of political influence amongst Oregon voters.
-    -  Television advertising is one of the most popular and most expensive ways to reach voters. [^5]
+    -  Television advertising is one of the most popular and most expensive ways to reach voters. <sup>5</sup>
 
 ## Target Users
 
@@ -56,9 +54,9 @@ We are helping Oregon voters make bias-free informed decisions and empower journ
 1. Primary customer segments: Political [journalist](#journalist), [civic activist](#activist), [common voter](#voter).
 2. Customers segment’s _biggest_ problem **: ??**
 3. Create provisional persona based on your assumptions 
-4. Conduct user discovery to validate or invalidate your assumptions about the effectiveness of the preliminary design.[^3]
-5. Revisit your problem space [^4]
-6. Source  [^2]
+4. Conduct user discovery to validate or invalidate your assumptions about the effectiveness of the preliminary design.<sup>3</sup>
+5. Revisit your problem space <sup>4</sup>
+6. Source  <sup>2</sup>
 
 ### Journalist
 
@@ -90,7 +88,7 @@ _(available upon request)_
 
 ### Scripts
 
-To examine the effectiveness of the preliminary design concept: [^1] [^3]
+To examine the effectiveness of the preliminary design concept: <sup>1, 3</sup>
 
 #### For the Journalist
 
@@ -128,7 +126,7 @@ To examine the effectiveness of the preliminary design concept: [^1] [^3]
             - 70,000 weekly circulation
             - Print: 335,000 monthly readership
             - Web: 1.4mm monthly sessions
-- Voters [^6]
+- Voters <sup>6</sup>
     - 2.2mm registered
     - 1.5 votes cast
     - 70% turnout
@@ -279,19 +277,18 @@ Revenue Streams
 - Website
 - Local news write-ups
 
-#### Footnotes
+#### Notes
 
-[^1]: Frishberg, Leo; Lambdin, Charles (2015-09-21). Presumptive Design: Design Provocations for Innovation. Morgan Kaufmann, p 276
-[^2]: Levy, Jaime (2015-05-20). UX Strategy: How to Devise Innovative Digital Products that People Want (p. 41). O'Reilly Media. Kindle Edition. 
-[^3]: Rubin, Jeffrey; Chisnell, Dana (2008-08-04). Handbook of Usability Testing: Howto Plan, Design, and Conduct Effective Tests (Kindle Location 968). Wiley. Kindle Edition. 
-[^4]: Frishberg, Leo; Lambdin, Charles (2015-09-21). Presumptive Design: Design Provocations for Innovation. Morgan Kaufmann, p 112
-[^5]: [Public Integrity](http://www.publicintegrity.org/2015/10/01/18079/who-s-trying-influence-2015-elections)
-[^6]: [Oregon.gov](http://sos.oregon.gov/elections/Documents/Voter_Turnout_History_General_Election.pdf)
-[^7]: [Columbia Univ](https://blogs.cul.columbia.edu/journalism/2012/09/campaign-finance-info/)
-[^8]: [Nigel Jaquiss, Wikipedia](https://en.wikipedia.org/wiki/Nigel_Jaquiss)
-[^9]: [Jason Bernert, LinkedIn Profile](https://www.linkedin.com/in/jasonbernert)
-[^10]: [Veteran Political Reporter Jell Maples Joins OPB Newsroom, OPB](http://www.opb.org/pressroom/pressrelease/veteran-political-reporter-jeff-mapes-joins-opb-newsroom/)
-[^11]: [Yahoo Developer Network - Autocomplete](https://developer.yahoo.com/ypatterns/selection/autocomplete.html)
-[^12]: [How to Search on Google](https://support.google.com/websearch/answer/134479?hl=en)
-[^13]: [Accessing Product Opportunities](http://www.svpg.com/assessing-product-opportunities/)
-
+1. Frishberg, Leo; Lambdin, Charles (2015-09-21). Presumptive Design: Design Provocations for Innovation. Morgan Kaufmann, p 276
+2. Levy, Jaime (2015-05-20). UX Strategy: How to Devise Innovative Digital Products that People Want (p. 41). O'Reilly Media. Kindle Edition.
+3. Rubin, Jeffrey; Chisnell, Dana (2008-08-04). Handbook of Usability Testing: Howto Plan, Design, and Conduct Effective Tests (Kindle Location 968). Wiley. Kindle Edition.
+4. Frishberg, Leo; Lambdin, Charles (2015-09-21). Presumptive Design: Design Provocations for Innovation. Morgan Kaufmann, p 112
+5. [Public Integrity](http://www.publicintegrity.org/2015/10/01/18079/who-s-trying-influence-2015-elections)
+6. [Oregon.gov](http://sos.oregon.gov/elections/Documents/Voter_Turnout_History_General_Election.pdf)
+7. [Columbia Univ](https://blogs.cul.columbia.edu/journalism/2012/09/campaign-finance-info/)
+8. [Nigel Jaquiss, Wikipedia](https://en.wikipedia.org/wiki/Nigel_Jaquiss)
+9. [Jason Bernert, LinkedIn Profile](https://www.linkedin.com/in/jasonbernert)
+10.  political-reporter-jeff-mapes-joins-opb-newsroom/)
+11. [Yahoo Developer Network - Autocomplete](https://developer.yahoo.com/ypatterns/selection/autocomplete.html)
+12. [How to Search on Google](https://support.google.com/websearch/answer/134479?hl=en)
+13. [Accessing Product Opportunities](http://www.svpg.com/assessing-product-opportunities/)
